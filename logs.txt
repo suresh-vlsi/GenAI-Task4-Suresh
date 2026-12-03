@@ -1,0 +1,114 @@
+PS C:\Users\Lenovo\GenAI-Task4> py task1.py
+Sales records written to sales_data.txt
+
+Contents of sales_data.txt:
+1200
+450
+980
+1500
+3000
+
+PS C:\Users\Lenovo\GenAI-Task4> py task2.py
+1. Entire file using read():
+1200
+450
+980
+1500
+3000
+
+2. First line using readline():
+1200
+3. Sales as a list of integers:
+[1200, 450, 980, 1500, 3000]
+PS C:\Users\Lenovo\GenAI-Task4> 
+PS C:\Users\Lenovo\GenAI-Task4> py task3.py
+New sales appended.
+
+Updated sales data:
+1200
+450
+980
+1500
+3000
+5000
+2500
+1700
+
+Total number of lines: 8
+PS C:\Users\Lenovo\GenAI-Task4> py task4.py
+Total Sales: 16330
+Highest Sale: 5000
+Lowest Sale: 450
+Average Sale: 2041.25
+PS C:\Users\Lenovo\GenAI-Task4> 
+PS C:\Users\Lenovo\GenAI-Task4> py task5.py
+
+Enter details for product 1
+Product name: Speaker
+Product price: 1399
+
+Enter details for product 2
+Product name: SSD 
+Product price: 13999
+
+Enter details for product 3
+Product name: Headset
+Product price: 1799
+
+Product details saved to products.txt
+
+Product Information
+-------------------
+Product: Speaker | Price: 1399
+Product: SSD | Price: 13999
+Product: Headset | Price: 1799
+PS C:\Users\Lenovo\GenAI-Task4> 
+PS C:\Users\Lenovo\GenAI-Task4> py task6.py
+Enter the filename to open: sales_data.txt
+
+File contents:
+1200
+450
+980
+1500
+3000
+5000
+2500
+1700
+
+
+PS C:\Users\Lenovo\GenAI-Task4> py task6.py
+Enter the filename to open: suresh.txt
+File not found. Please check the filename.
+PS C:\Users\Lenovo\GenAI-Task4> 
+PS C:\Users\Lenovo\GenAI-Task4> py task7.py
+Enter discount percentage: 10
+
+Discount Report
+Product | Original Price | Discounted Price
+--------------------------------------------
+Mouse | 500 | 450.0
+Keyboard | 800 | 720.0
+Monitor | 7000 | 6300.0
+Pendrive | 400 | 360.0
+Camera | 5000 | 4500.0
+
+Total Items: 5
+Average Discounted Price: 2466.0
+
+PS C:\Users\Lenovo\GenAI-Task4> py task7.py
+Enter discount percentage: 15
+
+Discount Report
+Product | Original Price | Discounted Price
+--------------------------------------------
+Mouse | 500 | 425.0
+Keyboard | 800 | 680.0
+Monitor | 7000 | 5950.0
+Pendrive | 400 | 340.0
+Camera | 5000 | 4250.0
+
+Total Items: 5
+Average Discounted Price: 2329.0
+
+PS C:\Users\Lenovo\GenAI-Task4> 
